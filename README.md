@@ -1,1 +1,1 @@
-Imagenes temporales de referencia para entrenamiento de avatar en Higgsfield. Se eliminaran tras la importacion.
+Repositorio temporal. Las imagenes de referencia ya fueron importadas a Higgsfield y eliminadas de aqui. Puedes borrar este repositorio.
